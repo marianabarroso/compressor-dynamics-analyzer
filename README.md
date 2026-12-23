@@ -1,6 +1,6 @@
 # Análisis dinámico de compresores con ráfagas de tono
 
-Código en Python para caracterizar compresores de audio con ráfagas sinusoidales (*tone bursts*). Genera el estímulo, mide la reducción de ganancia, los tiempos de ataque y liberación y la distorsión armónica total más ruido (THD+N), y grafica las grabaciones. Contiene los datos y resultados que respaldan las Tablas 11 y 13 a 16 de la tesis.
+Código en Python para caracterizar compresores de audio con ráfagas sinusoidales (*tone bursts*). Genera el estímulo, mide la reducción de ganancia, los tiempos de ataque y liberación y la distorsión armónica total más ruido (THD+N), y grafica las grabaciones. Contiene los datos y resultados que respaldan las Tablas 13, 14 y 16 de la tesis.
 
 ![Ganancia del UA 1176 durante el ataque y la liberación a 1 kHz](resultados/UA1176_1000Hz.png)
 
@@ -18,7 +18,6 @@ Código en Python para caracterizar compresores de audio con ráfagas sinusoidal
 | `validacion/semiciclos_mbc4000.py` | Asimetría de la onda comprimida del MBC4000 (comentario de la Tabla 16) |
 | `tests/` | Pruebas automáticas |
 | `resultados/` | Mediciones por ráfaga, resúmenes y figuras de control |
-| `capturas_rew/` | Pantallas de Room EQ Wizard y sus lecturas (Tablas 11 y 15) |
 
 ## Instalación
 
@@ -95,6 +94,8 @@ Lo que no se puede medir se informa como `nan`, con el motivo. No debe reemplaza
 | FFT y ventana | 262.144 puntos, Blackman-Harris de 7 términos | Igual |
 | Banda | 20 Hz a 22 kHz | 0 a 45,6 kHz |
 | Cálculo | `medir_thdn.py` | Lectura de pantalla |
+
+Los valores de las Tablas 11 y 15 se leyeron en Room EQ Wizard (REW) y no se calculan con este código. Las pantallas no se incluyen en el repositorio.
 
 Las dos series difieren en banda, nivel y ajuste de los equipos, por lo que no son intercambiables.
 
