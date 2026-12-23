@@ -30,7 +30,7 @@ Sin las grabaciones, se omiten las tres pruebas que las necesitan.
 
 ## Grabaciones
 
-Las ocho grabaciones y los dos estímulos se distribuyen en `capturas.zip`, adjunto a la versión [`v1.0-thesis`](https://github.com/marianabarroso/compressor-dynamics-analyzer/releases/tag/v1.0-thesis). Son archivos FLAC (sin pérdida) de 96 kHz y 24 bits, con las mismas muestras que los WAV originales. Hay que descomprimirlo en la raíz del repositorio, de modo que quede la carpeta `capturas/`.
+Las ocho grabaciones y los dos estímulos están adjuntos a la versión [`v1.0-thesis`](https://github.com/marianabarroso/compressor-dynamics-analyzer/releases/tag/v1.0-thesis). Son diez archivos FLAC (sin pérdida) de 96 kHz y 24 bits, con las mismas muestras que los WAV originales. Para usarlos, hay que crear una carpeta `capturas/` en la raíz del repositorio y descargarlos ahí, sin cambiarles el nombre.
 
 ```bash
 python ejecutar_analisis.py                    # regenera resultados/

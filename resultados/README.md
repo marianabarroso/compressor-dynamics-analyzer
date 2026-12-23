@@ -1,6 +1,6 @@
 # Resultados
 
-Generados con `ejecutar_analisis.py` a partir de `capturas.zip`.
+Generados con `ejecutar_analisis.py` a partir de las grabaciones adjuntas a la versión `v1.0-thesis`.
 
 | Archivo | Contenido | Tabla de la tesis |
 |---|---|---|
