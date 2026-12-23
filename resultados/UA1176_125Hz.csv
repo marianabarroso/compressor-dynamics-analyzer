@@ -1,0 +1,11 @@
+﻿rafaga,ataque_63_ms,ataque_2db_ms,liberacion_63_ms,liberacion_2db_ms,gr_db,sobrepico_db,g_pre_db,g_comp_db,g_post_db,thd_comp_pct,latencia_ms,desfase_grados,avisos
+1,nan,nan,110.5746,342.0887,9.2395,2.5393,-3.6078,-12.8473,-3.7102,1.5622,0.2448,10.9530,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+2,nan,nan,113.5641,354.8758,9.2714,2.5555,-3.5861,-12.8575,-3.7090,1.5506,0.2448,10.9409,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+3,nan,nan,110.6637,342.4757,9.2458,2.5409,-3.6079,-12.8537,-3.6657,1.5607,0.2448,10.9554,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+4,nan,nan,113.1745,349.3972,9.2387,2.5266,-3.6095,-12.8482,-3.7219,1.5600,0.2448,10.9420,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+5,nan,nan,113.6435,353.4610,9.2421,2.5348,-3.6128,-12.8550,-3.7242,1.5567,0.2448,10.9466,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+6,nan,nan,113.3919,352.9492,9.2415,2.5293,-3.6084,-12.8499,-3.7188,1.5600,0.2448,10.9496,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+7,nan,nan,113.9331,357.5525,9.2554,2.5336,-3.5966,-12.8519,-3.7180,1.5566,0.2448,10.9405,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+8,nan,nan,114.5525,361.5773,9.2497,2.5380,-3.6154,-12.8651,-3.7308,1.5533,0.2448,10.9461,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+9,nan,nan,113.2087,349.0407,9.2376,2.5334,-3.6123,-12.8499,-3.7188,1.5617,0.2448,10.9514,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).
+10,nan,nan,113.6078,353.4634,9.2375,2.5257,-3.6086,-12.8461,-3.7236,1.5667,0.2448,10.9517,ataque_63_ms: menor que la resolución a 125 Hz (< 16 ms). | ataque_2db_ms: menor que la resolución a 125 Hz (< 16 ms).

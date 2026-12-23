@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si usás este código, citalo con estos metadatos."
+title: "compressor-dynamics-analyzer"
+abstract: "Análisis dinámico de compresores de audio con ráfagas de tono: reducción de ganancia, tiempos de ataque y liberación, y THD+N."
+type: software
+authors:
+  - family-names: Barroso
+    given-names: Mariana Mercedes
+version: "v1.0-thesis"
+license: MIT
+repository-code: "https://github.com/marianabarroso/compressor-dynamics-analyzer"
+keywords:
+  - compresor
+  - tone burst
+  - ataque y liberación
+  - THD+N

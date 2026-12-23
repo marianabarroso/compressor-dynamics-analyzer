@@ -1,0 +1,11 @@
+﻿rafaga,ataque_63_ms,ataque_2db_ms,liberacion_63_ms,liberacion_2db_ms,gr_db,sobrepico_db,g_pre_db,g_comp_db,g_post_db,thd_comp_pct,latencia_ms,desfase_grados,avisos
+1,nan,nan,nan,nan,8.8719,nan,-5.1386,-14.0104,-5.1390,25.1825,-0.3097,3.4283,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+2,nan,nan,nan,nan,8.8725,nan,-5.1372,-14.0097,-5.1380,25.1813,-0.3097,3.4282,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+3,nan,nan,nan,nan,8.8717,nan,-5.1376,-14.0093,-5.1367,25.1827,-0.3097,3.4283,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+4,nan,nan,nan,nan,8.8722,nan,-5.1369,-14.0090,-5.1380,25.1796,-0.3097,3.4281,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+5,nan,nan,nan,nan,8.8724,nan,-5.1364,-14.0088,-5.1367,25.1787,-0.3097,3.4281,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+6,nan,nan,nan,nan,8.8726,nan,-5.1364,-14.0090,-5.1366,25.1788,-0.3097,3.4281,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+7,nan,nan,nan,nan,8.8714,nan,-5.1377,-14.0091,-5.1380,25.1814,-0.3097,3.4281,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+8,nan,nan,nan,nan,8.8727,nan,-5.1363,-14.0090,-5.1366,25.1813,-0.3097,3.4280,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+9,nan,nan,nan,nan,8.8724,nan,-5.1362,-14.0086,-5.1366,25.1800,-0.3097,3.4282,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
+10,nan,nan,nan,nan,8.8725,nan,-5.1364,-14.0089,-5.1375,25.1796,-0.3097,3.4280,THD de 25 % en compresión: la onda está deformada dentro de cada ciclo y no existe una envolvente de la que medir tiempos.
